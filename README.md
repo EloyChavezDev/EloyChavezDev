@@ -8,7 +8,7 @@ Bienvenidos a mi laboratorio técnico. Me dedico a cerrar la brecha entre la com
 
 ### 🧬 Sobre mí
 - 🧪 **En el laboratorio:** Investigando cómo la IA puede personalizar el aprendizaje y optimizar procesos académicos.
-- 👨‍💻 **DevOps & Infrastructure:** Gestionando la infraestructura técnica en [Universidad Continente Americano](https://uca.edu.mx/).
+- 👨‍💻 **DevOps & Infrastructure:** Gestionando la infraestructura técnica en <a href="https://uca.edu.mx/" target="_blank">Universidad Continente Americano</a>.
 - 🎤 **Public Speaking:** Speaker en PlatziConf, UCA (2022-2023) y conferencista de tecnología.
 - 🔴 **Fun Fact:** Entrenador Pokémon y coleccionista de hardware NAS.
 
@@ -26,13 +26,6 @@ Bienvenidos a mi laboratorio técnico. Me dedico a cerrar la brecha entre la com
 <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" width="36" height="36" alt="TailwindCSS" /></a>
 <a href="https://www.adobe.com/uk/products/photoshop.html" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/photoshop-colored.svg" width="36" height="36" alt="Photoshop" /></a>
 <a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" width="36" height="36" alt="Figma" /></a>
-</p>
-
----
-
-### 📊 My Stats & Connections
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=EloyChavezDev&show_icons=true&theme=tokyonight&count_private=true" alt="Eloy Chavez GitHub Stats" />
 </p>
 
 ---
