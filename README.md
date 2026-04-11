@@ -26,7 +26,7 @@ Bienvenidos a mi laboratorio técnico. Me dedico a cerrar la brecha entre la com
 <a href="https://astro.build/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/astro/astro-original.svg" width="36" height="36" alt="Astro" /></a>
 <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" width="36" height="36" alt="TailwindCSS" /></a>
 
-<a href="https://openai.com/chatgpt" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/openai/white" width="36" height="36" alt="ChatGPT" /></a>
+<img src="https://skillicons.dev/icons?i=openai,gcp" alt="AI Tools" height="36" />
 <a href="https://ollama.com/" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/ollama/white" width="36" height="36" alt="Ollama" /></a>
 <a href="https://anthropic.com/claude" target="_blank" rel="noreferrer"><img src="https://cdn.simpleicons.org/anthropic/white" width="36" height="36" alt="Claude" /></a>
 <a href="https://workspace.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" width="36" height="36" alt="GSuite" /></a>
