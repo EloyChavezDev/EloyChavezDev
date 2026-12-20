@@ -1,8 +1,6 @@
 # Hi there! I'm Eloy Chavez 👋 
 
-### Systems Teacher | AI Developer | Tech Speaker 🧪💻
-
-Bienvenidos a mi laboratorio técnico. Me dedico a cerrar la brecha entre la complejidad del desarrollo de software y la claridad de la enseñanza, con un enfoque especializado en **Inteligencia Artificial aplicada a la educación**.
+### Systems Teacher | AI Developer | Tech Speaker — IA aplicada a la educación y procesos de escuelas y negocios. Celaya, MX.**.
 
 ---
 
